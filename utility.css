@@ -1,0 +1,41 @@
+.border{
+    border: 2px solid black;
+    margin: 4px;
+}
+.flex{
+    display: flex;
+}
+.justify-center{
+    justify-content: center;
+}
+.items-center{
+    align-items: center;
+}
+.rounded{
+    border-radius: 8px;
+}
+.m-1{
+  margin: 5px 0px;
+}
+.p-1{
+    padding: 10px;
+}
+.bg-black {
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+.icon{
+    width: 36px;
+}
+
+.invert {
+    filter: invert(1);
+    width: 18px;
+}
+
+.bg-gray {
+    background-color: #121212;
+}
+#play{
+    width: 34px;
+}
